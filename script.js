@@ -65,18 +65,27 @@ filterPills.forEach((pill) => {
   });
 });
 
-// 5. Project Detail Modal
+// 5. Project Detail Modal + Direct Link Support
 const modalOverlay = document.getElementById('projectModal');
 const closeModalBtn = document.getElementById('closeModalBtn');
 const modalCategory = document.getElementById('modalCategory');
 const modalHeading = document.getElementById('modalHeading');
 const modalSummary = document.getElementById('modalSummary');
+const modalProjectLink = document.getElementById('modalProjectLink');
 
 document.querySelectorAll('.tile-more-btn').forEach((btn) => {
   btn.addEventListener('click', () => {
     modalCategory.textContent = btn.dataset.category;
     modalHeading.textContent = btn.dataset.title;
     modalSummary.textContent = btn.dataset.summary;
+
+    if (btn.dataset.url) {
+      modalProjectLink.href = btn.dataset.url;
+      modalProjectLink.style.display = 'inline-flex';
+    } else {
+      modalProjectLink.style.display = 'none';
+    }
+
     modalOverlay.classList.add('open');
     modalOverlay.setAttribute('aria-hidden', 'false');
   });
