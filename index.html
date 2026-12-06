@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Israt Jahan | IT Operations & Web Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Subtle Ambient Shapes -->
+  <div class="bg-orb orb-1" aria-hidden="true"></div>
+  <div class="bg-orb orb-2" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <!-- LEFT VCARD SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="avatar-ring">
+          <img
+            src="profile.jpg"
+            alt="Israt Jahan"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+          />
+          <div class="avatar-fallback">IJ</div>
+          <span class="status-dot" title="Available for IT & Web Opportunities"></span>
+        </div>
+
+        <div class="identity">
+          <h1 class="name">Israt Jahan</h1>
+          <div class="typing-wrapper">
+            <span id="typed-role">Trainee Sub-Assistant Engineer</span><span class="cursor">|</span>
+          </div>
+          <p class="edu-pill">BSc in CSE • MIT (University of Dhaka)</p>
+        </div>
+
+        <button class="sidebar-toggle" id="sidebarToggle" aria-expanded="false">
+          <span>Show Contacts</span>
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+      </div>
+
+      <div class="sidebar-details" id="sidebarDetails">
+        <div class="separator"></div>
+
+        <ul class="contact-list">
+          <li class="contact-item">
+            <div class="icon-badge"><i class="fa-solid fa-envelope"></i></div>
+            <div class="contact-meta">
+              <span class="meta-label">Email</span>
+              <a href="mailto:isratjahantisha1920@gmail.com" class="meta-value">isratjahantisha1920@gmail.com</a>
+            </div>
+            <button class="copy-btn" data-copy="isratjahantisha1920@gmail.com" title="Copy Email">
+              <i class="fa-regular fa-copy"></i>
+            </button>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-badge"><i class="fa-solid fa-phone"></i></div>
+            <div class="contact-meta">
+              <span class="meta-label">Phone</span>
+              <a href="tel:+8801613834695" class="meta-value">01613834695 / 01998472518</a>
+            </div>
+            <button class="copy-btn" data-copy="01613834695" title="Copy Primary Number">
+              <i class="fa-regular fa-copy"></i>
+            </button>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-badge"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="contact-meta">
+              <span class="meta-label">Location</span>
+              <span class="meta-value">Sector 12, Uttara West, Dhaka</span>
+            </div>
+          </li>
+
+          <li class="contact-item">
+            <div class="icon-badge"><i class="fa-solid fa-briefcase"></i></div>
+            <div class="contact-meta">
+              <span class="meta-label">Experience</span>
+              <span class="meta-value">1.4+ Years in University IT</span>
+            </div>
+          </li>
+        </ul>
+
+        <div class="separator"></div>
+
+        <div class="social-row">
+          <a href="https://www.linkedin.com/in/israt-jahan-0979022b3" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+            <span>LinkedIn</span>
+          </a>
+          <a href="https://github.com/israt123-hub/" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+            <span>GitHub</span>
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- RIGHT CONTENT PANEL -->
+    <main class="main-panel">
+      <!-- FLOATING / TOP TAB NAVBAR -->
+      <nav class="navbar" aria-label="Portfolio sections">
+        <button class="nav-link active" data-target="about">About</button>
+        <button class="nav-link" data-target="resume">Resume</button>
+        <button class="nav-link" data-target="portfolio">Projects & Awards</button>
+        <button class="nav-link" data-target="contact">Contact</button>
+      </nav>
+
+      <!-- 1. ABOUT SECTION -->
+      <section class="page-section active" id="about">
+        <header class="section-head">
+          <h2>About Me</h2>
+          <div class="accent-bar"></div>
+        </header>
+
+        <p class="intro-copy">
+          IT professional with a <strong>BSc in Computer Science & Engineering</strong> and hands-on experience in university IT operations, website administration, ERP management, IT asset tracking, technical documentation, and institutional reporting. Currently pursuing a <strong>Master of Information Technology (MIT)</strong> at the University of Dhaka while managing institutional web portals and operational systems.
+        </p>
+
+        <!-- Key Highlights Strip -->
+        <div class="metrics-strip">
+          <div class="metric-card">
+            <span class="metric-num">1.4+</span>
+            <span class="metric-text">Years IT Experience</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-num">3.64</span>
+            <span class="metric-text">BSc CSE CGPA (Out of 4)</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-num">7+</span>
+            <span class="metric-text">Web & Database Tools</span>
+          </div>
+        </div>
+
+        <h3 class="block-title">What I Do</h3>
+        <div class="service-grid">
+          <article class="service-card tilt-card">
+            <div class="service-icon"><i class="fa-solid fa-globe"></i></div>
+            <div>
+              <h4>Website & Portal Administration</h4>
+              <p>Managing university websites, subdomains, faculty profiles, menus, sitemaps, notices, and WordPress portals.</p>
+            </div>
+          </article>
+
+          <article class="service-card tilt-card">
+            <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+            <div>
+              <h4>Web & Database Development</h4>
+              <p>Building and maintaining web modules using HTML, CSS, PHP, MySQL, Python, Firebase, and local XAMPP environments.</p>
+            </div>
+          </article>
+
+          <article class="service-card tilt-card">
+            <div class="service-icon"><i class="fa-solid fa-server"></i></div>
+            <div>
+              <h4>IT Asset & Procurement Records</h4>
+              <p>Logging hardware specifications into asset systems, reviewing vendor quotations, and preparing comparative statements (CS).</p>
+            </div>
+          </article>
+
+          <article class="service-card tilt-card">
+            <div class="service-icon"><i class="fa-solid fa-file-lines"></i></div>
+            <div>
+              <h4>Reporting & User Documentation</h4>
+              <p>Analyzing academic/administrative data for institutional reports and authoring user manuals for ET, Task, and Convocation systems.</p>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="block-title">Core Tech Stack</h3>
+        <div class="tech-marquee">
+          <span class="tech-pill"><i class="fa-brands fa-html5"></i> HTML5</span>
+          <span class="tech-pill"><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+          <span class="tech-pill"><i class="fa-brands fa-php"></i> PHP</span>
+          <span class="tech-pill"><i class="fa-solid fa-database"></i> MySQL</span>
+          <span class="tech-pill"><i class="fa-brands fa-python"></i> Python</span>
+          <span class="tech-pill"><i class="fa-solid fa-fire"></i> Firebase</span>
+          <span class="tech-pill"><i class="fa-brands fa-wordpress"></i> WordPress</span>
+          <span class="tech-pill"><i class="fa-solid fa-laptop-code"></i> XAMPP</span>
+        </div>
+      </section>
+
+      <!-- 2. RESUME SECTION -->
+      <section class="page-section" id="resume">
+        <header class="section-head">
+          <h2>Resume</h2>
+          <div class="accent-bar"></div>
+        </header>
+
+        <!-- Experience Timeline -->
+        <div class="timeline-block">
+          <div class="timeline-heading">
+            <div class="icon-badge"><i class="fa-solid fa-briefcase"></i></div>
+            <h3>Experience</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <h4>Trainee Sub-Assistant Engineer</h4>
+                <span class="date-chip">01 Jan, 2026 — Continuing</span>
+              </div>
+              <p class="place">Shanto Mariam University of Creative Technology • Uttara, Dhaka</p>
+              <p class="focus-line">Documentation & Reporting • Software QA • Website Management</p>
+              <ul class="task-list">
+                <li>Manage and maintain the university's main website and subdomains, including faculty profiles, webpages, menus, news, notices, and navigation sitemaps.</li>
+                <li>Maintain official IT documentation including requisitions, bills, comparative statements (CS), IT notes, external notes, and agreements.</li>
+                <li>Record purchased IT products and equipment with detailed hardware specifications in the asset management system and compile lab requirements.</li>
+                <li>Analyze academic and administrative data for attendance, payment, registration, scholarship, and inventory reports.</li>
+                <li>Author user guidelines and manuals for the ET System, Task Management System, and Convocation.</li>
+              </ul>
+            </li>
+
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <h4>IT Intern</h4>
+                <span class="date-chip">23 Aug, 2025 — 31 Dec, 2025</span>
+              </div>
+              <p class="place">Shanto Mariam University of Creative Technology • Sector 17/H-1, Uttara, Dhaka</p>
+              <p class="focus-line">ERP Software • Web Development • WordPress</p>
+              <ul class="task-list">
+                <li>Executed website updates, WordPress administration, business analysis, operational data management, and managerial documentation support.</li>
+              </ul>
+            </li>
+          </ol>
+        </div>
+
+        <!-- Education Timeline -->
+        <div class="timeline-block">
+          <div class="timeline-heading">
+            <div class="icon-badge"><i class="fa-solid fa-graduation-cap"></i></div>
+            <h3>Education</h3>
+          </div>
+
+          <ol class="timeline-list">
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <h4>Master of Information Technology (MIT)</h4>
+                <span class="date-chip">Ongoing • 2027</span>
+              </div>
+              <p class="place">University of Dhaka</p>
+              <p class="detail-line">Status: Appeared (1.5-Year Program)</p>
+            </li>
+
+            <li class="timeline-item">
+              <div class="timeline-top">
+                <h4>BSc in Computer Science & Engineering</h4>
+                <span class="date-chip">2025</span>
+              </div>
+              <p class="place">Shanto-Mariam University of Creative Technology</p>
+              <p class="detail-line">Result: CGPA 3.64 out of 4.00 (4 Years)</p>
+            </li>
+
+            
+          </ol>
+        </div>
+
+        <!-- Animated Skill Bars & Certifications -->
+        <h3 class="block-title">Professional Competencies</h3>
+        <div class="skills-card">
+          <div class="skill-row">
+            <div class="skill-label"><span>Website & WordPress Administration</span><span>92%</span></div>
+            <div class="progress-track"><div class="progress-fill" data-width="92%"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-label"><span>Technical Documentation, CS & User Manuals</span><span>90%</span></div>
+            <div class="progress-track"><div class="progress-fill" data-width="90%"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-label"><span>HTML, CSS, PHP & MySQL</span><span>85%</span></div>
+            <div class="progress-track"><div class="progress-fill" data-width="85%"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-label"><span>IT Asset Management & Institutional Reporting</span><span>88%</span></div>
+            <div class="progress-track"><div class="progress-fill" data-width="88%"></div></div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-label"><span>Python & Firebase</span><span>78%</span></div>
+            <div class="progress-track"><div class="progress-fill" data-width="78%"></div></div>
+          </div>
+        </div>
+
+        <h3 class="block-title">Training & Languages</h3>
+        <div class="two-col-cards">
+          <div class="mini-box">
+            <h4>Certifications (APTECH Computer Education)</h4>
+            <p>• Advanced Professional Microsoft Office Applications (2016)</p>
+            <p>• Spoken English & Freehand Writing (2016)</p>
+          </div>
+          <div class="mini-box">
+            <h4>Language Proficiency</h4>
+            <p>• <strong>English:</strong> High (Reading, Writing, Speaking)</p>
+            <p>• <strong>Bangla:</strong> High (Reading, Writing, Speaking)</p>
+            <p>• <strong>Hindi:</strong> High (Speaking)</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. PROJECTS & AWARDS SECTION -->
+      <section class="page-section" id="portfolio">
+        <header class="section-head">
+          <h2>Projects & Awards</h2>
+          <div class="accent-bar"></div>
+        </header>
+
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="research">AI & Research</button>
+          <button class="filter-btn" data-filter="award">Awards & Hardware</button>
+          <button class="filter-btn" data-filter="operations">Institutional Systems</button>
+        </div>
+
+        <div class="portfolio-grid">
+          <article class="work-card" data-category="research">
+            <div class="work-banner gradient-blue">
+              <i class="fa-solid fa-brain"></i>
+              <span class="work-tag">Deep Learning Research</span>
+            </div>
+            <div class="work-body">
+              <h3>CNN & ViT Hybrid Model for Alzheimer's Classification</h3>
+              <p>Multi-class MRI classification framework distinguishing Normal, Mild, Moderate, and Very Mild Dementia using hybrid CNN-Vision Transformer architectures.</p>
+              <button
+                class="detail-trigger"
+                data-title="CNN & ViT Hybrid Model for Alzheimer's Disease Classification"
+                data-tag="Deep Learning & Medical Imaging"
+                data-desc="Designed and evaluated a hybrid Convolutional Neural Network (CNN) and Vision Transformer (ViT) deep learning classification pipeline on brain MRI scans across four clinical stages: Normal, Very Mild Dementia, Mild Dementia, and Moderate Dementia."
+              >
+                View Overview <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="award">
+            <div class="work-banner gradient-indigo">
+              <i class="fa-solid fa-trophy"></i>
+              <span class="work-tag">2nd Runner-Up Award</span>
+            </div>
+            <div class="work-body">
+              <h3>Hardware Contest — CSE FEST 2022 v1.0 (SMUCT)</h3>
+              <p>Designed and implemented an electronic LED-blinking control circuit using discrete electronic components and practical circuit prototyping.</p>
+              <div class="card-actions">
+                <button
+                  class="detail-trigger"
+                  data-title="2nd Runner-Up — Hardware Contest (CSE FEST 2022 v1.0)"
+                  data-tag="Award • Shanto-Mariam University of Creative Technology"
+                  data-desc="Built and demonstrated a functional electronic circuit controlling LED blinking intervals using foundational circuit theory, breadboard prototyping, and hardware debugging."
+                  data-link="https://drive.google.com/file/d/10EaOJ1LCZM1IT_74DPVkpFVsIQz1PkwP/view?usp=sharing"
+                >
+                  Details <i class="fa-solid fa-arrow-right"></i>
+                </button>
+                <a href="https://drive.google.com/file/d/10EaOJ1LCZM1IT_74DPVkpFVsIQz1PkwP/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="ext-link">
+                  Certificate <i class="fa-solid fa-up-right-from-square"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card" data-category="operations">
+            <div class="work-banner gradient-sky">
+              <i class="fa-solid fa-sitemap"></i>
+              <span class="work-tag">University IT & Web Ops</span>
+            </div>
+            <div class="work-body">
+              <h3>University Web Portals & System User Guides</h3>
+              <p>Administered main university webpages, subdomains, faculty directories, and authored operational manuals for ET, Task Management, and Convocation systems.</p>
+              <button
+                class="detail-trigger"
+                data-title="Institutional Web Administration & User Guidelines"
+                data-tag="IT Operations & Documentation"
+                data-desc="Structured university web navigation sitemaps, maintained faculty profiles and notices, tracked IT hardware assets, and created step-by-step user manuals for internal ET Systems, Task Management, and Convocation workflows."
+              >
+                View Overview <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 4. CONTACT SECTION -->
+      <section class="page-section" id="contact">
+        <header class="section-head">
+          <h2>Contact</h2>
+          <div class="accent-bar"></div>
+        </header>
+
+        <p class="intro-copy">
+          Interested in discussing IT operations, website management, technical documentation, or software/web roles in Dhaka? Send a message below.
+        </p>
+
+        <div class="contact-cards">
+          <div class="mini-box">
+            <h4><i class="fa-solid fa-envelope-open-text"></i> Direct Email</h4>
+            <p>isratjahantisha1920@gmail.com</p>
+          </div>
+          <div class="mini-box">
+            <h4><i class="fa-solid fa-location-crosshairs"></i> Current Base</h4>
+            <p>Sector 12, Uttara West, Dhaka, Bangladesh</p>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="input-grid">
+            <div class="field-group">
+              <label for="senderName">Full Name</label>
+              <input type="text" id="senderName" placeholder="Enter your name" required />
+            </div>
+            <div class="field-group">
+              <label for="senderEmail">Email Address</label>
+              <input type="email" id="senderEmail" placeholder="name@example.com" required />
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="senderSubject">Subject</label>
+            <input type="text" id="senderSubject" placeholder="Job Opportunity / Project Inquiry" required />
+          </div>
+
+          <div class="field-group">
+            <label for="senderMessage">Message</label>
+            <textarea id="senderMessage" rows="5" placeholder="Write your message..." required></textarea>
+          </div>
+
+          <button type="submit" class="submit-btn">
+            <i class="fa-solid fa-paper-plane"></i>
+            <span>Send Message</span>
+          </button>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <!-- PROJECT / AWARD MODAL -->
+  <div class="modal-backdrop" id="detailModal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <span class="modal-badge" id="modalTag">Category</span>
+      <h3 id="modalTitle">Title</h3>
+      <p id="modalDesc">Description</p>
+      <a href="#" target="_blank" rel="noopener noreferrer" class="modal-cta" id="modalLink" style="display: none;">
+        Open Certificate <i class="fa-solid fa-up-right-from-square"></i>
+      </a>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
