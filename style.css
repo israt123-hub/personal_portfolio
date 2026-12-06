@@ -1156,3 +1156,28 @@ body {
     grid-template-columns: 1fr;
   }
 }
+.tile-actions-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.tile-ext-link {
+  text-decoration: none;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #ffffff;
+  background: var(--primary);
+  padding: 6px 12px;
+  border-radius: 7px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: background 0.2s ease;
+}
+
+.tile-ext-link:hover {
+  background: var(--primary-dark);
+}
